@@ -2,6 +2,8 @@
 
 Backend developer in Bogotá, Colombia. I build and maintain the integrations that keep an ecommerce operation running: storefront, ERP, marketplaces and shipping.
 
+Try the webhook receiver in your browser on [my page](https://mariarolo.github.io).
+
 Systems engineer with 3+ years of experience, currently working on digital channels for a retail company, across backend development and QA. Most of my work sits between VTEX and Dynamics 365: orders, catalog, logistics and marketplace connections.
 
 ## Projects
@@ -12,7 +14,10 @@ Receives VTEX-style order webhooks. It verifies an HMAC-SHA256 signature over th
 **[Catalog Sync API](https://github.com/MariaRoLo/catalog-sync-api)** · Java 17, Spring Boot, PostgreSQL, Docker<br>
 Pulls products from a VTEX store's public catalog, stores them locally and serves them through a REST API.
 
-Both run locally with `mvn spring-boot:run`, no database to install.
+**[HealthBridge](https://github.com/MariaRoLo/healthbridge-mcp)** · TypeScript, Cloudflare Workers, Kotlin<br>
+Lets an AI assistant read the data from my own watch over MCP. The phone can only write, the assistant can only read, and the server logs no health values. Built with AI assistance.
+
+The two Java services run locally with `mvn spring-boot:run`, no database to install.
 
 ## What I work with
 
